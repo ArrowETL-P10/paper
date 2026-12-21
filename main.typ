@@ -20,7 +20,7 @@
   #text(15pt, weight: "bold")[
     ArrowETL: An Arrow-based Batch-First ETL Runtime with Python Interoperability
   ]
-  #v(1.4em)
+  #v(1.5em)
 
   #let person((name, user)) = align(center)[
     #name \
